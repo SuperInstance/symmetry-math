@@ -16,6 +16,8 @@ Symmetry is universal — from Islamic geometric patterns to the hexagonal symme
 pip install symmetry-math
 ```
 
+The npm package `symmetry-math` is a separate JavaScript implementation; its source is in [`js/`](js/).
+
 ## Quick Start
 
 ```python

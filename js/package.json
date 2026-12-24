@@ -1,0 +1,36 @@
+{
+  "name": "symmetry-math",
+  "version": "1.0.4",
+  "description": "Mathematics of symmetry — group theory, wallpaper groups, orbit-stabilizer, Burnside lemma for the browser",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/index.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^6.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuperInstance/symmetry-math.git",
+    "directory": "js"
+  },
+  "homepage": "https://github.com/SuperInstance/symmetry-math/tree/main/js#readme",
+  "bugs": {
+    "url": "https://github.com/SuperInstance/symmetry-math/issues"
+  },
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/index.js",
+    "dist/index.d.ts",
+    "src",
+    "test",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
